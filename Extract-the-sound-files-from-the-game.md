@@ -1,6 +1,6 @@
 If you want to extract the sound files from the game, it's quite a complicated process, especially if you don't know what you're doing, but here's a rough description:
 
-Open the game's .pak file with UModel (you need a specific version, it's been posted on this sub already).
+Open the game's .pak file with [Fmodel.exe](https://github.com/iAmAsval/FModel) or ([Umodel](https://github.com/gildor2/UEViewer)) (you need a specific version, it's been posted on this sub already).
 
 Export the contents of the "WwiseAudio" folder
 
